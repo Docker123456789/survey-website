@@ -1,0 +1,66 @@
+/* Body styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f4f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header with gradient */
+.header-section {
+  background: linear-gradient(135deg, #0d6efd, #5a9cf6);
+}
+
+/* ID Selector for title */
+#page-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Intro text */
+.lead {
+  font-style: italic;
+  color: #555;
+}
+
+/* Card-style form */
+.survey-card {
+  max-width: 600px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Form labels */
+form label {
+  font-weight: 600;
+  color: #444;
+}
+
+/* Inputs focus effect */
+form input:focus,
+form textarea:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 6px rgba(13, 110, 253, 0.3);
+}
+
+/* Custom gradient button */
+.btn-gradient {
+  background: linear-gradient(90deg, #198754, #20c997);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  transition: 0.3s ease-in-out;
+}
+
+.btn-gradient:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+.footer-section {
+  background: #343a40;
+  font-size: 0.9rem;
+}
